@@ -1,6 +1,7 @@
 "use client";
 
 import { useState, useCallback } from "react";
+import Link from "next/link";
 import { AudioRecorder } from "@/components/AudioRecorder";
 import { TranscriptDisplay } from "@/components/TranscriptDisplay";
 import { ValidationForm } from "@/components/ValidationForm";
@@ -170,7 +171,13 @@ export default function Home() {
             </div>
           </div>
 
-          <div className="flex items-center gap-2 text-xs">
+          <div className="flex flex-wrap items-center gap-2 text-xs">
+            <Link
+              href="/pacient"
+              className="inline-flex items-center gap-1.5 rounded-lg bg-teal-600 px-3 py-1.5 font-semibold text-white shadow-xs hover:bg-teal-700 transition-colors"
+            >
+              🪪 Dosar Pacient (Card Sănătate)
+            </Link>
             <span className="inline-flex items-center gap-1.5 rounded-full bg-emerald-50 border border-emerald-200 px-3 py-1 font-medium text-emerald-800">
               <span className="h-2 w-2 rounded-full bg-emerald-500" />
               GDPR: Stocare locală · Audio șters la validare
